@@ -1,6 +1,8 @@
 # Kitchenfinity
 
-Build parametric, Gridfinity-compatible kitchen organizers in OpenSCAD. Keep editable `.scad` files as the source of truth. STL and 3MF exports are optional.
+Build parametric, Gridfinity-compatible kitchen organizers in OpenSCAD. Keep editable `.scad` files as the source of truth.
+
+**Do not export anything unless the user explicitly requests it.** This includes STL, 3MF, images and temporary exports for verification.
 
 ## Models
 
@@ -20,6 +22,6 @@ Import `use <../lib/gridfinity_base.scad>` from models. Use `gridfinity_base(col
 
 ## Verification
 
-- Preview and render changed models in OpenSCAD when available. Check defaults and a representative parameter change. Inspect warnings, dimensions and printable geometry.
+- Preview and render changed models in OpenSCAD without exporting files. Check defaults and a representative parameter change. Inspect warnings, dimensions and printable geometry.
 - Check imports and placement in the drawer or a temporary scene. Confirm each call produces one holder and try a rotated placement for rectangular footprints.
 - Report checks performed and skipped. Distinguish rendered, printed and physically fit-tested designs. Update the README when models or setup steps become available.
